@@ -1,0 +1,1802 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Captación Fútbol Formativo · CF Sant Andreu de la Barca (2027/2028)</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                    },
+                    colors: {
+                        sab: {
+                            yellow: '#FFD100',
+                            yellowDark: '#E5BC00',
+                            red: '#D71920',
+                            redDark: '#B01218',
+                            dark: '#0F172A',
+                            slate: '#1E293B'
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #F8FAFC;
+            color: #0F172A;
+        }
+        /* Barras de desplazamiento limpias */
+        ::-webkit-scrollbar {
+            width: 6px;
+            height: 6px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #F1F5F9;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #CBD5E1;
+            border-radius: 9999px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #94A3B8;
+        }
+    </style>
+</head>
+<body class="min-h-screen flex flex-col antialiased selection:bg-sab-yellow selection:text-sab-dark">
+
+    <!-- =====================================================================
+         CABECERA PRINCIPAL DEL CLUB Y SELECTOR DE SCOUTER ACTIVO
+    ====================================================================== -->
+    <header class="bg-sab-dark text-white sticky top-0 z-30 shadow-lg border-b border-slate-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-wrap items-center justify-between gap-3 py-3 border-b border-white/10">
+                <!-- Emblema del club -->
+                <div class="flex items-center gap-3">
+                    <div class="w-11 h-11 rounded-xl bg-white/95 p-1 shadow-md shrink-0 flex items-center justify-center">
+                        <svg viewBox="-6 -6 212 222" preserveAspectRatio="xMidYMid meet" class="w-full h-full" xmlns="http://www.w3.org/2000/svg" aria-label="Escudo C.F.S.A.B.A.">
+                            <defs>
+                                <polygon id="cfsaba-shield-shape" points="74,4 126,4 196,90 196,118 126,206 74,206 4,118 4,90" />
+                                <clipPath id="cfsaba-shield-clip">
+                                    <use href="#cfsaba-shield-shape" />
+                                </clipPath>
+                            </defs>
+                            <g clip-path="url(#cfsaba-shield-clip)">
+                                <!-- Mitad superior azul -->
+                                <rect x="0" y="0" width="200" height="92" fill="#0095D9" />
+                                <!-- Emblema superior negro (cruz de San Andrés y barca/corona) -->
+                                <g fill="#111827">
+                                    <rect x="97" y="20" width="6" height="22" />
+                                    <polygon points="73,38 127,38 120,49 80,49" />
+                                    <polygon points="55,46 66,37 115,82 104,91" />
+                                    <polygon points="145,46 134,37 85,82 96,91" />
+                                    <rect x="81" y="55" width="38" height="7" />
+                                </g>
+                                <!-- Mitad inferior amarilla con barras rojas (senyera) -->
+                                <rect x="0" y="116" width="200" height="94" fill="#FFD100" />
+                                <rect x="33" y="116" width="17" height="94" fill="#D71920" />
+                                <rect x="67" y="116" width="17" height="94" fill="#D71920" />
+                                <rect x="100" y="116" width="17" height="94" fill="#D71920" />
+                                <rect x="133" y="116" width="17" height="94" fill="#D71920" />
+                                <!-- Franja blanca central con siglas -->
+                                <rect x="0" y="90" width="200" height="28" fill="#FFFFFF" />
+                                <line x1="0" y1="90" x2="200" y2="90" stroke="#111827" stroke-width="3.5" />
+                                <line x1="0" y1="118" x2="200" y2="118" stroke="#111827" stroke-width="3.5" />
+                                <text x="100" y="111" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-weight="900" font-size="21" letter-spacing="1.2" fill="#111827">C.F.S.A.B.A.</text>
+                                <!-- Balón clásico inferior -->
+                                <g transform="translate(100, 158)">
+                                    <circle cx="0" cy="0" r="29" fill="#FFFFFF" stroke="#111827" stroke-width="3.5" />
+                                    <path d="M -26,-11 L -6,-5 L 8,-14 L 18,-22" fill="none" stroke="#111827" stroke-width="3" />
+                                    <path d="M -6,-5 L -11,13 L 6,21 L 24,12" fill="none" stroke="#111827" stroke-width="3" />
+                                    <path d="M 8,-14 L 13,4 L 6,21" fill="none" stroke="#111827" stroke-width="3" />
+                                    <path d="M -11,13 L -22,19" fill="none" stroke="#111827" stroke-width="3" />
+                                    <path d="M 13,4 L 28,2" fill="none" stroke="#111827" stroke-width="3" />
+                                </g>
+                            </g>
+                            <!-- Contorno hexagonal exterior -->
+                            <use href="#cfsaba-shield-shape" fill="none" stroke="#111827" stroke-width="4" stroke-linejoin="round" />
+                        </svg>
+                    </div>
+                    <div>
+                        <div class="flex items-center gap-2">
+                            <h1 class="font-extrabold text-base sm:text-lg tracking-tight leading-none text-white">CF Sant Andreu de la Barca</h1>
+                            <span class="hidden sm:inline-flex items-center px-2 py-0.5 rounded-full text-[11px] font-bold bg-sab-yellow text-sab-dark">
+                                Temporada 2027/2028
+                            </span>
+                        </div>
+                        <p class="text-xs text-slate-300 mt-1 flex items-center gap-1.5">
+                            <span class="w-2 h-2 rounded-full bg-emerald-400 inline-block"></span>
+                            Área de Captación · Fútbol Formativo (Fútbol 7 · Can Salvi)
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Controles rápidos de Scouter Activo, FCF y Nuevo Jugador -->
+                <div class="flex items-center gap-2 sm:gap-3 flex-wrap">
+                    <!-- Selector del Scouter que está trabajando -->
+                    <div class="flex items-center bg-slate-800/90 border border-slate-700 rounded-xl px-2.5 py-1.5 gap-2">
+                        <i data-lucide="user-check" class="w-4 h-4 text-sab-yellow shrink-0"></i>
+                        <div class="flex flex-col">
+                            <span class="text-[10px] uppercase tracking-wider text-slate-400 font-semibold leading-none">Scouter activo</span>
+                            <select id="active-scout-select" onchange="changeActiveScout(this.value)" class="bg-slate-800 text-xs sm:text-sm font-bold text-white focus:outline-none cursor-pointer pr-1 mt-0.5 rounded">
+                                <!-- Se rellena dinámicamente -->
+                            </select>
+                        </div>
+                        <button onclick="openScoutsModal()" title="Configurar nombres de los 4 scouters" class="p-1.5 rounded-lg text-slate-300 hover:text-sab-yellow hover:bg-slate-700 transition">
+                            <i data-lucide="settings-2" class="w-3.5 h-3.5"></i>
+                        </button>
+                    </div>
+
+                    <!-- Botón Acceso Rápido FCF -->
+                    <button onclick="openFCFFloating('https://www.fcf.cat/')" title="Abrir portal oficial de la FCF en ventana acoplada" class="inline-flex items-center gap-1.5 px-3 py-2 rounded-xl bg-slate-800 hover:bg-slate-700 text-slate-100 border border-slate-700 font-semibold text-xs sm:text-sm transition cursor-pointer">
+                        <i data-lucide="globe" class="w-4 h-4 text-sab-yellow"></i>
+                        <span class="hidden md:inline">Abrir FCF</span>
+                    </button>
+
+                    <!-- Botón Nuevo Jugador -->
+                    <button onclick="openPlayerModal()" class="inline-flex items-center gap-2 px-3.5 py-2.5 rounded-xl bg-sab-yellow hover:bg-sab-yellowDark text-sab-dark font-bold text-xs sm:text-sm shadow-md transition cursor-pointer">
+                        <i data-lucide="user-plus" class="w-4 h-4"></i>
+                        <span>Nuevo Jugador</span>
+                    </button>
+                </div>
+            </div>
+
+            <!-- Barra de Navegación por Pestañas -->
+            <nav class="flex items-center gap-1 sm:gap-2 overflow-x-auto py-2 no-scrollbar" aria-label="Navegación principal">
+                <button id="nav-dashboard" onclick="switchTab('dashboard')" class="nav-btn active flex items-center gap-2 px-3.5 py-2 rounded-xl text-xs sm:text-sm font-semibold whitespace-nowrap transition bg-white/15 text-white">
+                    <i data-lucide="layout-dashboard" class="w-4 h-4 text-sab-yellow"></i>
+                    <span>Panel General</span>
+                </button>
+                <button id="nav-players" onclick="switchTab('players')" class="nav-btn flex items-center gap-2 px-3.5 py-2 rounded-xl text-xs sm:text-sm font-semibold whitespace-nowrap transition text-slate-300 hover:text-white hover:bg-white/10">
+                    <i data-lucide="users" class="w-4 h-4"></i>
+                    <span>Cartera de Jugadores</span>
+                    <span id="badge-total-players" class="ml-1 px-2 py-0.5 text-[11px] rounded-full bg-slate-700 text-slate-200 font-bold">0</span>
+                </button>
+                <button id="nav-trials" onclick="switchTab('trials')" class="nav-btn flex items-center gap-2 px-3.5 py-2 rounded-xl text-xs sm:text-sm font-semibold whitespace-nowrap transition text-slate-300 hover:text-white hover:bg-white/10">
+                    <i data-lucide="calendar-check" class="w-4 h-4"></i>
+                    <span>Agenda Can Salvi</span>
+                    <span id="badge-total-trials" class="ml-1 px-2 py-0.5 text-[11px] rounded-full bg-sab-red text-white font-bold">0</span>
+                </button>
+                <button id="nav-fcf" onclick="switchTab('fcf')" class="nav-btn flex items-center gap-2 px-3.5 py-2 rounded-xl text-xs sm:text-sm font-semibold whitespace-nowrap transition text-slate-300 hover:text-white hover:bg-white/10">
+                    <i data-lucide="external-link" class="w-4 h-4"></i>
+                    <span>Acceso FCF</span>
+                </button>
+            </nav>
+        </div>
+    </header>
+
+    <!-- =====================================================================
+         CONTENIDO PRINCIPAL
+    ====================================================================== -->
+    <main class="flex-1 max-w-7xl w-full mx-auto px-4 sm:px-6 lg:px-8 py-6">
+
+        <!-- =================================================================
+             VISTA 1: PANEL GENERAL (DASHBOARD DEL EQUIPO DE CAPTACIÓN)
+        ================================================================== -->
+        <section id="view-dashboard" class="space-y-6">
+            <!-- Banner de estado de temporada y herramientas rápidas -->
+            <div class="bg-white rounded-2xl p-5 border border-slate-200/80 shadow-sm flex flex-col md:flex-row md:items-center justify-between gap-4">
+                <div>
+                    <span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-lg bg-amber-50 text-amber-800 border border-amber-200 text-xs font-bold">
+                        <i data-lucide="shield" class="w-3.5 h-3.5 text-sab-red"></i>
+                        Planificación Fútbol 7 · 2027/2028
+                    </span>
+                    <h2 class="text-xl sm:text-2xl font-extrabold text-slate-900 mt-2">Cuadro de Mando de Captación</h2>
+                    <p class="text-sm text-slate-600 mt-0.5">
+                        Seguimiento subjetivo compartido por los <strong class="text-slate-800">4 scouters</strong> en campos del Baix Llobregat y pruebas en Can Salvi.
+                    </p>
+                </div>
+            </div>
+
+            <!-- Tarjetas KPI Principales -->
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+                <div class="bg-white rounded-2xl p-5 border border-slate-200/80 shadow-sm flex items-start justify-between">
+                    <div>
+                        <p class="text-xs font-semibold uppercase tracking-wider text-slate-500">Jugadores en Radar</p>
+                        <p id="kpi-total" class="text-3xl font-extrabold text-slate-900 mt-1.5">0</p>
+                        <p class="text-xs text-slate-500 mt-1">Fichas activas F7</p>
+                    </div>
+                    <div class="w-11 h-11 rounded-2xl bg-slate-100 text-slate-700 flex items-center justify-center">
+                        <i data-lucide="radar" class="w-5 h-5"></i>
+                    </div>
+                </div>
+
+                <div class="bg-white rounded-2xl p-5 border border-slate-200/80 shadow-sm flex items-start justify-between">
+                    <div>
+                        <p class="text-xs font-semibold uppercase tracking-wider text-slate-500">Prioridad Alta</p>
+                        <p id="kpi-priority" class="text-3xl font-extrabold text-sab-red mt-1.5">0</p>
+                        <p class="text-xs text-slate-500 mt-1">Objetivo preferente</p>
+                    </div>
+                    <div class="w-11 h-11 rounded-2xl bg-rose-50 text-sab-red flex items-center justify-center">
+                        <i data-lucide="flame" class="w-5 h-5"></i>
+                    </div>
+                </div>
+
+                <div class="bg-white rounded-2xl p-5 border border-slate-200/80 shadow-sm flex items-start justify-between">
+                    <div>
+                        <p class="text-xs font-semibold uppercase tracking-wider text-slate-500">Pruebas Can Salvi</p>
+                        <p id="kpi-trials" class="text-3xl font-extrabold text-amber-600 mt-1.5">0</p>
+                        <p class="text-xs text-slate-500 mt-1">Sesiones agendadas</p>
+                    </div>
+                    <div class="w-11 h-11 rounded-2xl bg-amber-50 text-amber-600 flex items-center justify-center">
+                        <i data-lucide="calendar-clock" class="w-5 h-5"></i>
+                    </div>
+                </div>
+
+                <div class="bg-white rounded-2xl p-5 border border-slate-200/80 shadow-sm flex items-start justify-between">
+                    <div>
+                        <p class="text-xs font-semibold uppercase tracking-wider text-slate-500">Compromisos 27/28</p>
+                        <p id="kpi-signed" class="text-3xl font-extrabold text-emerald-600 mt-1.5">0</p>
+                        <p class="text-xs text-slate-500 mt-1">Confirmados para el club</p>
+                    </div>
+                    <div class="w-11 h-11 rounded-2xl bg-emerald-50 text-emerald-600 flex items-center justify-center">
+                        <i data-lucide="check-circle-2" class="w-5 h-5"></i>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Desglose por Categorías F7 y Actividad de los 4 Scouters -->
+            <div class="grid grid-cols-1 lg:grid-cols-3 gap-6">
+                <!-- Reparto por Categoría F7 (2027/2028) -->
+                <div class="lg:col-span-2 bg-white rounded-2xl p-5 border border-slate-200/80 shadow-sm">
+                    <div class="flex items-center justify-between mb-4">
+                        <div>
+                            <h3 class="font-bold text-base text-slate-900">Cobertura por Categoría F7 (Temp. 2027/2028)</h3>
+                            <p class="text-xs text-slate-500">Generaciones nacidas entre 2016 y 2022</p>
+                        </div>
+                        <button onclick="switchTab('players')" class="text-xs font-bold text-sab-red hover:underline">Ver todos &rarr;</button>
+                    </div>
+                    <div id="category-breakdown" class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                        <!-- Se rellena dinámicamente -->
+                    </div>
+                </div>
+
+                <!-- Actividad de los 4 Scouters -->
+                <div class="bg-white rounded-2xl p-5 border border-slate-200/80 shadow-sm flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center justify-between mb-4">
+                            <div>
+                                <h3 class="font-bold text-base text-slate-900">Equipo de 4 Scouters</h3>
+                                <p class="text-xs text-slate-500">Informes registrados por captador</p>
+                            </div>
+                            <button onclick="openScoutsModal()" class="p-1.5 rounded-lg bg-slate-100 hover:bg-slate-200 text-slate-700 transition" title="Editar nombres">
+                                <i data-lucide="pencil" class="w-3.5 h-3.5"></i>
+                            </button>
+                        </div>
+                        <div id="scouts-summary-list" class="space-y-3">
+                            <!-- Se rellena dinámicamente -->
+                        </div>
+                    </div>
+                    <div class="mt-5 pt-4 border-t border-slate-100">
+                        <p class="text-[11px] text-slate-500 leading-relaxed">
+                            <strong class="text-slate-700">Consejo de campo:</strong> Cambia el <em>Scouter activo</em> en la barra superior antes de crear o comentar una ficha para que quede registrada tu autoría.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Jugadores Destacados / Prioridad Alta -->
+            <div class="bg-white rounded-2xl p-5 border border-slate-200/80 shadow-sm">
+                <div class="flex items-center justify-between mb-4">
+                    <div>
+                        <h3 class="font-bold text-base text-slate-900">Objetivos Prioritarios y Próximas Pruebas</h3>
+                        <p class="text-xs text-slate-500">Jugadores marcados con prioridad alta o citados próximamente en Can Salvi</p>
+                    </div>
+                    <button onclick="openPlayerModal()" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-sab-dark text-white text-xs font-bold hover:bg-slate-800 transition">
+                        <i data-lucide="plus" class="w-3.5 h-3.5 text-sab-yellow"></i>
+                        Añadir Ficha
+                    </button>
+                </div>
+                <div id="dashboard-highlights" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
+                    <!-- Se rellena dinámicamente -->
+                </div>
+            </div>
+        </section>
+
+        <!-- =================================================================
+             VISTA 2: CARTERA DE JUGADORES (FICHAS SUBJETIVAS F7)
+        ================================================================== -->
+        <section id="view-players" class="hidden space-y-5">
+            <!-- Barra de Filtros y Búsqueda -->
+            <div class="bg-white rounded-2xl p-4 sm:p-5 border border-slate-200/80 shadow-sm space-y-4">
+                <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+                    <div>
+                        <h2 class="text-lg sm:text-xl font-extrabold text-slate-900">Cartera de Captación Fútbol 7</h2>
+                        <p class="text-xs text-slate-500">Filtra por categoría 2027/2028, demarcación, estado del proceso o scouter.</p>
+                    </div>
+                    <div class="flex items-center gap-2">
+                        <button onclick="resetFilters()" class="px-3 py-2 rounded-xl border border-slate-200 text-xs font-semibold text-slate-600 hover:bg-slate-50 transition">
+                            Limpiar filtros
+                        </button>
+                        <button onclick="openPlayerModal()" class="inline-flex items-center gap-1.5 px-4 py-2 rounded-xl bg-sab-yellow hover:bg-sab-yellowDark text-sab-dark text-xs font-extrabold shadow-sm transition">
+                            <i data-lucide="user-plus" class="w-4 h-4"></i>
+                            Nueva Ficha
+                        </button>
+                    </div>
+                </div>
+
+                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-3">
+                    <!-- Buscador por texto -->
+                    <div class="lg:col-span-2 relative">
+                        <i data-lucide="search" class="w-4 h-4 text-slate-400 absolute left-3.5 top-1/2 -translate-y-1/2"></i>
+                        <input type="text" id="filter-search" oninput="renderPlayersGrid()" placeholder="Buscar por nombre, club actual o nota..." class="w-full pl-10 pr-3.5 py-2.5 rounded-xl border border-slate-200 text-sm focus:outline-none focus:ring-2 focus:ring-sab-yellow focus:border-sab-dark">
+                    </div>
+
+                    <!-- Filtro Categoría F7 -->
+                    <div>
+                        <select id="filter-category" onchange="renderPlayersGrid()" class="w-full px-3 py-2.5 rounded-xl border border-slate-200 text-sm bg-white focus:outline-none focus:ring-2 focus:ring-sab-yellow">
+                            <option value="ALL">Todas las categorías F7</option>
+                            <option value="Sub 12 (2016)">Sub 12 (2016)</option>
+                            <option value="Sub 11 (2017)">Sub 11 (2017)</option>
+                            <option value="Sub 10 (2018)">Sub 10 (2018)</option>
+                            <option value="Sub 9 (2019)">Sub 9 (2019)</option>
+                            <option value="Sub 8 (2020)">Sub 8 (2020)</option>
+                            <option value="Sub 7 / Promeses (2021-22)">Sub 7 / Promeses (2021-22)</option>
+                        </select>
+                    </div>
+
+                    <!-- Filtro Estado -->
+                    <div>
+                        <select id="filter-status" onchange="renderPlayersGrid()" class="w-full px-3 py-2.5 rounded-xl border border-slate-200 text-sm bg-white focus:outline-none focus:ring-2 focus:ring-sab-yellow">
+                            <option value="ALL">Todos los estados</option>
+                            <option value="En seguimiento">En seguimiento</option>
+                            <option value="Prioridad alta">Prioridad alta</option>
+                            <option value="Contactado">Contactado</option>
+                            <option value="Prueba programada">Prueba programada</option>
+                            <option value="Fichado 27/28">Fichado 27/28</option>
+                            <option value="Descartado">Descartado</option>
+                        </select>
+                    </div>
+
+                    <!-- Filtro Scouter -->
+                    <div>
+                        <select id="filter-scout" onchange="renderPlayersGrid()" class="w-full px-3 py-2.5 rounded-xl border border-slate-200 text-sm bg-white focus:outline-none focus:ring-2 focus:ring-sab-yellow">
+                            <option value="ALL">Todos los scouters</option>
+                            <!-- Se rellena dinámicamente -->
+                        </select>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Rejilla de Tarjetas de Jugadores -->
+            <div id="players-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
+                <!-- Se rellena dinámicamente -->
+            </div>
+        </section>
+
+        <!-- =================================================================
+             VISTA 3: AGENDA DE PRUEBAS EN CAN SALVI
+        ================================================================== -->
+        <section id="view-trials" class="hidden space-y-5">
+            <div class="bg-white rounded-2xl p-5 border border-slate-200/80 shadow-sm flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+                <div>
+                    <span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-lg bg-emerald-50 text-emerald-700 border border-emerald-200 text-xs font-bold">
+                        <i data-lucide="map-pin" class="w-3.5 h-3.5"></i>
+                        Instalaciones Municipales Can Salvi
+                    </span>
+                    <h2 class="text-xl font-extrabold text-slate-900 mt-1.5">Agenda de Sesiones de Prueba y Contacto Familiar</h2>
+                    <p class="text-xs sm:text-sm text-slate-500 mt-0.5">
+                        Organiza los entrenamientos de captación en Sant Andreu de la Barca y envía recordatorios por WhatsApp a las familias.
+                    </p>
+                </div>
+                <button onclick="openPlayerModal(null, true)" class="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-sab-dark hover:bg-slate-800 text-white text-xs sm:text-sm font-bold shadow-sm transition shrink-0">
+                    <i data-lucide="calendar-plus" class="w-4 h-4 text-sab-yellow"></i>
+                    Agendar Nueva Prueba
+                </button>
+            </div>
+
+            <div id="trials-list" class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                <!-- Se rellena dinámicamente -->
+            </div>
+        </section>
+
+        <!-- =================================================================
+             VISTA 4: ACCESO DIRECTO A LA FEDERACIÓ CATALANA DE FUTBOL (FCF)
+        ================================================================== -->
+        <section id="view-fcf" class="hidden space-y-6">
+            <!-- Cabecera y Modo Pantalla Dividida -->
+            <div class="bg-gradient-to-br from-sab-dark via-slate-900 to-slate-800 text-white rounded-2xl p-6 shadow-md border border-slate-700">
+                <div class="flex flex-col lg:flex-row lg:items-center justify-between gap-6">
+                    <div class="space-y-2 max-w-2xl">
+                        <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white/10 text-sab-yellow text-xs font-bold">
+                            <i data-lucide="shield-check" class="w-3.5 h-3.5"></i>
+                            Federació Catalana de Futbol · fcf.cat
+                        </div>
+                        <h2 class="text-xl sm:text-2xl font-extrabold tracking-tight">Acceso Directo a Actas, Clubs y Competiciones FCF</h2>
+                        <p class="text-xs sm:text-sm text-slate-300 leading-relaxed">
+                            Abre la web oficial de la FCF en una <strong class="text-white">ventana flotante acoplada a la derecha</strong> mientras mantienes abiertas tus fichas del CF Sant Andreu de la Barca a la izquierda para apuntar jugadores rápidamente.
+                        </p>
+                    </div>
+                    <div class="flex flex-wrap items-center gap-3 shrink-0">
+                        <button onclick="openFCFFloating('https://www.fcf.cat/')" class="inline-flex items-center gap-2 px-4 py-3 rounded-xl bg-sab-yellow hover:bg-sab-yellowDark text-sab-dark font-extrabold text-xs sm:text-sm shadow-lg transition cursor-pointer">
+                            <i data-lucide="columns-2" class="w-4 h-4"></i>
+                            Modo Pantalla Dividida (FCF)
+                        </button>
+                        <button onclick="openPlayerModal()" class="inline-flex items-center gap-2 px-4 py-3 rounded-xl bg-white/10 hover:bg-white/20 text-white border border-white/15 font-bold text-xs sm:text-sm transition cursor-pointer">
+                            <i data-lucide="user-plus" class="w-4 h-4 text-sab-yellow"></i>
+                            + Anotar Jugador desde Acta
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Tarjetas de Acceso Directo a las secciones clave de FCF (solo Portada FCF y Buscador de Clubs) -->
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                <!-- Tarjeta 1: Portada FCF -->
+                <div class="bg-white rounded-2xl p-5 border border-slate-200/80 shadow-sm flex flex-col justify-between hover:border-slate-300 transition">
+                    <div>
+                        <div class="flex items-center justify-between mb-3">
+                            <div class="w-10 h-10 rounded-xl bg-blue-50 text-blue-700 flex items-center justify-center">
+                                <i data-lucide="globe" class="w-5 h-5"></i>
+                            </div>
+                            <span class="text-[11px] font-bold uppercase tracking-wider text-slate-400">Portal Principal</span>
+                        </div>
+                        <h3 class="font-extrabold text-base text-slate-900">Portada Oficial FCF</h3>
+                        <p class="text-xs text-slate-500 mt-1 leading-relaxed">
+                            Acceso directo a <span class="font-semibold text-slate-700">fcf.cat</span> para consultar competiciones, actas F7, calendarios, horarios del fin de semana y comunicados oficiales.
+                        </p>
+                    </div>
+                    <div class="flex items-center gap-2 mt-5 pt-4 border-t border-slate-100">
+                        <button onclick="openFCFFloating('https://www.fcf.cat/')" class="flex-1 inline-flex items-center justify-center gap-1.5 px-3 py-2 rounded-xl bg-sab-dark hover:bg-slate-800 text-white text-xs font-bold transition cursor-pointer">
+                            <i data-lucide="app-window" class="w-3.5 h-3.5 text-sab-yellow"></i>
+                            Ventana Flotante
+                        </button>
+                        <a href="https://www.fcf.cat/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-1 px-3 py-2 rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-700 text-xs font-bold transition">
+                            <span>Pestaña</span>
+                            <i data-lucide="external-link" class="w-3.5 h-3.5"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Tarjeta 2: Buscador de Clubs -->
+                <div class="bg-white rounded-2xl p-5 border border-slate-200/80 shadow-sm flex flex-col justify-between hover:border-slate-300 transition">
+                    <div>
+                        <div class="flex items-center justify-between mb-3">
+                            <div class="w-10 h-10 rounded-xl bg-rose-50 text-sab-red flex items-center justify-center">
+                                <i data-lucide="shield" class="w-5 h-5"></i>
+                            </div>
+                            <span class="text-[11px] font-bold uppercase tracking-wider text-slate-400">Baix Llobregat</span>
+                        </div>
+                        <h3 class="font-extrabold text-base text-slate-900">Buscador de Clubs</h3>
+                        <p class="text-xs text-slate-500 mt-1 leading-relaxed">
+                            Localiza rápidamente los equipos inscritos de Sant Andreu de la Barca, Martorell, Pallejà, Abrera, Corbera o Castellbisbal.
+                        </p>
+                    </div>
+                    <div class="flex items-center gap-2 mt-5 pt-4 border-t border-slate-100">
+                        <button onclick="openFCFFloating('https://www.fcf.cat/clubs')" class="flex-1 inline-flex items-center justify-center gap-1.5 px-3 py-2 rounded-xl bg-sab-dark hover:bg-slate-800 text-white text-xs font-bold transition cursor-pointer">
+                            <i data-lucide="app-window" class="w-3.5 h-3.5 text-sab-yellow"></i>
+                            Ventana Flotante
+                        </button>
+                        <a href="https://www.fcf.cat/clubs" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-1 px-3 py-2 rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-700 text-xs font-bold transition">
+                            <span>Pestaña</span>
+                            <i data-lucide="external-link" class="w-3.5 h-3.5"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- =====================================================================
+         MODAL 1: CREAR / EDITAR FICHA DE JUGADOR (EVALUACIÓN SUBJETIVA)
+    ====================================================================== -->
+    <div id="player-modal" class="fixed inset-0 z-50 hidden bg-slate-900/60 backdrop-blur-xs overflow-y-auto p-4 sm:p-6">
+        <div class="bg-white rounded-2xl max-w-3xl w-full mx-auto shadow-2xl border border-slate-200 overflow-hidden my-4">
+            <!-- Cabecera Modal -->
+            <div class="bg-sab-dark text-white px-6 py-4 flex items-center justify-between">
+                <div class="flex items-center gap-2.5">
+                    <div class="w-8 h-8 rounded-xl bg-sab-yellow text-sab-dark flex items-center justify-center font-extrabold text-xs">F7</div>
+                    <div>
+                        <h3 id="modal-player-title" class="font-extrabold text-base sm:text-lg leading-tight">Nueva Ficha de Captación</h3>
+                        <p class="text-[11px] text-slate-300">Temporada 2027/2028 · Registrado por <strong id="modal-scout-badge" class="text-sab-yellow">Scouter</strong></p>
+                    </div>
+                </div>
+                <button onclick="closePlayerModal()" class="p-2 rounded-xl text-slate-300 hover:text-white hover:bg-white/10 transition">
+                    <i data-lucide="x" class="w-5 h-5"></i>
+                </button>
+            </div>
+
+            <!-- Formulario -->
+            <form id="player-form" onsubmit="savePlayerForm(event)" class="p-6 space-y-6 max-h-[82vh] overflow-y-auto">
+                <input type="hidden" id="player-id">
+
+                <!-- Bloque 1: Datos Deportivos Básicos -->
+                <div>
+                    <h4 class="text-xs font-extrabold uppercase tracking-wider text-slate-400 mb-3 flex items-center gap-1.5">
+                        <i data-lucide="user" class="w-3.5 h-3.5 text-sab-red"></i>
+                        1. Identificación y Categoría 2027/2028
+                    </h4>
+                    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
+                        <div class="sm:col-span-2">
+                            <label class="block text-xs font-bold text-slate-700 mb-1">Nombre y Apellidos del Jugador *</label>
+                            <input type="text" id="field-name" required placeholder="Ej. Marc Vila Riera" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm focus:outline-none focus:ring-2 focus:ring-sab-yellow focus:border-sab-dark">
+                        </div>
+                        <div>
+                            <label class="block text-xs font-bold text-slate-700 mb-1">Año Nacimiento *</label>
+                            <select id="field-birthYear" onchange="autoSelectCategoryByYear()" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm bg-white focus:outline-none focus:ring-2 focus:ring-sab-yellow">
+                                <option value="2016">2016 (Sub 12)</option>
+                                <option value="2017">2017 (Sub 11)</option>
+                                <option value="2018" selected>2018 (Sub 10)</option>
+                                <option value="2019">2019 (Sub 9)</option>
+                                <option value="2020">2020 (Sub 8)</option>
+                                <option value="2021">2021 (Sub 7)</option>
+                                <option value="2022">2022 (Promeses)</option>
+                            </select>
+                        </div>
+
+                        <div class="sm:col-span-2">
+                            <label class="block text-xs font-bold text-slate-700 mb-1">Categoría F7 en 2027/2028 *</label>
+                            <select id="field-category" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm bg-white focus:outline-none focus:ring-2 focus:ring-sab-yellow">
+                                <option value="Sub 12 (2016)">Sub 12 (2016)</option>
+                                <option value="Sub 11 (2017)">Sub 11 (2017)</option>
+                                <option value="Sub 10 (2018)" selected>Sub 10 (2018)</option>
+                                <option value="Sub 9 (2019)">Sub 9 (2019)</option>
+                                <option value="Sub 8 (2020)">Sub 8 (2020)</option>
+                                <option value="Sub 7 / Promeses (2021-22)">Sub 7 / Promeses (2021-22)</option>
+                            </select>
+                        </div>
+
+                        <div>
+                            <label class="block text-xs font-bold text-slate-700 mb-1">Club / Escuela Actual</label>
+                            <input type="text" id="field-club" placeholder="Ej. AE Abrera, CF Martorell..." class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm focus:outline-none focus:ring-2 focus:ring-sab-yellow">
+                        </div>
+
+                        <div>
+                            <label class="block text-xs font-bold text-slate-700 mb-1">Demarcación Principal F7</label>
+                            <select id="field-position" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm bg-white focus:outline-none focus:ring-2 focus:ring-sab-yellow">
+                                <option value="Portero">Portero</option>
+                                <option value="Cierre / Defensa">Cierre / Defensa</option>
+                                <option value="Lateral / Carrilero">Lateral / Carrilero</option>
+                                <option value="Mediocentro / Organizador" selected>Mediocentro / Organizador</option>
+                                <option value="Extremo / Banda">Extremo / Banda</option>
+                                <option value="Delantero / Punta">Delantero / Punta</option>
+                                <option value="Polivalente F7">Polivalente F7</option>
+                            </select>
+                        </div>
+
+                        <div>
+                            <label class="block text-xs font-bold text-slate-700 mb-1">Pierna Hábil</label>
+                            <select id="field-foot" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm bg-white focus:outline-none focus:ring-2 focus:ring-sab-yellow">
+                                <option value="Diestro">Diestro</option>
+                                <option value="Zurdo">Zurdo</option>
+                                <option value="Ambidiestro">Ambidiestro</option>
+                            </select>
+                        </div>
+
+                        <div>
+                            <label class="block text-xs font-bold text-slate-700 mb-1">Estado del Proceso</label>
+                            <select id="field-status" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm bg-white font-semibold focus:outline-none focus:ring-2 focus:ring-sab-yellow">
+                                <option value="En seguimiento">En seguimiento</option>
+                                <option value="Prioridad alta">Prioridad alta</option>
+                                <option value="Contactado">Contactado</option>
+                                <option value="Prueba programada">Prueba programada</option>
+                                <option value="Fichado 27/28">Fichado 27/28</option>
+                                <option value="Descartado">Descartado</option>
+                            </select>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Bloque 2: Evaluación Subjetiva de Campo -->
+                <div class="bg-slate-50 rounded-2xl p-4 border border-slate-200/80 space-y-4">
+                    <div class="flex items-center justify-between">
+                        <h4 class="text-xs font-extrabold uppercase tracking-wider text-slate-600 flex items-center gap-1.5">
+                            <i data-lucide="clipboard-check" class="w-3.5 h-3.5 text-sab-red"></i>
+                            2. Valoración Subjetiva de Campo (Escala 1 a 10)
+                        </h4>
+                        <span id="modal-avg-score" class="px-2.5 py-1 rounded-lg bg-sab-dark text-sab-yellow text-xs font-extrabold">Media: 7.5</span>
+                    </div>
+
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                        <div>
+                            <div class="flex justify-between text-xs font-bold text-slate-700 mb-1">
+                                <span>Control, Pase y Perfilación</span>
+                                <span id="val-tech" class="text-sab-red">8</span>
+                            </div>
+                            <input type="range" id="field-tech" min="1" max="10" value="8" oninput="updateRangeLabels()" class="w-full accent-sab-dark cursor-pointer">
+                        </div>
+
+                        <div>
+                            <div class="flex justify-between text-xs font-bold text-slate-700 mb-1">
+                                <span>Toma de Decisión e Inteligencia</span>
+                                <span id="val-tact" class="text-sab-red">7</span>
+                            </div>
+                            <input type="range" id="field-tact" min="1" max="10" value="7" oninput="updateRangeLabels()" class="w-full accent-sab-dark cursor-pointer">
+                        </div>
+
+                        <div>
+                            <div class="flex justify-between text-xs font-bold text-slate-700 mb-1">
+                                <span>Coordinación, Agilidad y Ritmo</span>
+                                <span id="val-phys" class="text-sab-red">8</span>
+                            </div>
+                            <input type="range" id="field-phys" min="1" max="10" value="8" oninput="updateRangeLabels()" class="w-full accent-sab-dark cursor-pointer">
+                        </div>
+
+                        <div>
+                            <div class="flex justify-between text-xs font-bold text-slate-700 mb-1">
+                                <span>Actitud, Esfuerzo y Compañerismo</span>
+                                <span id="val-att" class="text-sab-red">8</span>
+                            </div>
+                            <input type="range" id="field-att" min="1" max="10" value="8" oninput="updateRangeLabels()" class="w-full accent-sab-dark cursor-pointer">
+                        </div>
+
+                        <div class="sm:col-span-2">
+                            <div class="flex justify-between text-xs font-bold text-slate-700 mb-1">
+                                <span>Fuerza Física, Potencia y Duelos</span>
+                                <span id="val-str" class="text-sab-red">7</span>
+                            </div>
+                            <input type="range" id="field-str" min="1" max="10" value="7" oninput="updateRangeLabels()" class="w-full accent-sab-dark cursor-pointer">
+                        </div>
+                    </div>
+
+                    <!-- Etiquetas rápidas de rasgos observados -->
+                    <div>
+                        <label class="block text-xs font-bold text-slate-700 mb-2">Rasgos destacados observados en el partido:</label>
+                        <div id="trait-chips-container" class="flex flex-wrap gap-2">
+                            <!-- Se rellena con botones seleccionables -->
+                        </div>
+                    </div>
+
+                    <div>
+                        <label class="block text-xs font-bold text-slate-700 mb-1">Informe Subjetivo / Partido Visto *</label>
+                        <textarea id="field-notes" rows="3" required placeholder="Describe dónde lo viste jugar, cómo se comporta con y sin balón, relación con compañeros y encaje en el modelo de Can Salvi..." class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm focus:outline-none focus:ring-2 focus:ring-sab-yellow"></textarea>
+                    </div>
+                </div>
+
+                <!-- Bloque 3: Contacto Familiar y Prueba en Can Salvi -->
+                <div>
+                    <h4 class="text-xs font-extrabold uppercase tracking-wider text-slate-400 mb-3 flex items-center gap-1.5">
+                        <i data-lucide="phone-call" class="w-3.5 h-3.5 text-emerald-600"></i>
+                        3. Contacto Familiar y Prueba en Can Salvi
+                    </h4>
+                    <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
+                        <div>
+                            <label class="block text-xs font-bold text-slate-700 mb-1">Nombre Padre / Madre / Tutor</label>
+                            <input type="text" id="field-parentName" placeholder="Ej. Jordi Vila" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm focus:outline-none focus:ring-2 focus:ring-sab-yellow">
+                        </div>
+                        <div>
+                            <label class="block text-xs font-bold text-slate-700 mb-1">Teléfono WhatsApp</label>
+                            <input type="tel" id="field-parentPhone" placeholder="Ej. 612345678" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm focus:outline-none focus:ring-2 focus:ring-sab-yellow">
+                        </div>
+                        <div>
+                            <label class="block text-xs font-bold text-slate-700 mb-1">Fecha y Hora Prueba (Can Salvi)</label>
+                            <input type="datetime-local" id="field-trialDate" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm focus:outline-none focus:ring-2 focus:ring-sab-yellow">
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Botones de Acción -->
+                <div class="flex items-center justify-end gap-3 pt-4 border-t border-slate-200">
+                    <button type="button" onclick="closePlayerModal()" class="px-4 py-2.5 rounded-xl border border-slate-300 text-xs sm:text-sm font-bold text-slate-700 hover:bg-slate-50 transition">
+                        Cancelar
+                    </button>
+                    <button type="submit" class="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-sab-yellow hover:bg-sab-yellowDark text-sab-dark text-xs sm:text-sm font-extrabold shadow-md transition cursor-pointer">
+                        <i data-lucide="save" class="w-4 h-4"></i>
+                        Guardar Ficha
+                    </button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <!-- =====================================================================
+         MODAL 2: DETALLE COMPLETO Y BITÁCORA COMPARTIDA DE LOS 4 SCOUTERS
+    ====================================================================== -->
+    <div id="detail-modal" class="fixed inset-0 z-50 hidden bg-slate-900/60 backdrop-blur-xs overflow-y-auto p-4 sm:p-6">
+        <div class="bg-white rounded-2xl max-w-2xl w-full mx-auto shadow-2xl border border-slate-200 overflow-hidden my-4">
+            <div id="detail-modal-content">
+                <!-- Se rellena dinámicamente -->
+            </div>
+        </div>
+    </div>
+
+    <!-- =====================================================================
+         MODAL 3: CONFIGURACIÓN DE LOS 4 SCOUTERS DEL CLUB
+    ====================================================================== -->
+    <div id="scouts-modal" class="fixed inset-0 z-50 hidden bg-slate-900/60 backdrop-blur-xs overflow-y-auto p-4 flex items-center justify-center">
+        <div class="bg-white rounded-2xl max-w-md w-full mx-auto shadow-2xl border border-slate-200 overflow-hidden">
+            <div class="bg-sab-dark text-white px-5 py-4 flex items-center justify-between">
+                <div class="flex items-center gap-2">
+                    <i data-lucide="users" class="w-5 h-5 text-sab-yellow"></i>
+                    <h3 class="font-extrabold text-base">Equipo de 4 Scouters (F7)</h3>
+                </div>
+                <button onclick="closeScoutsModal()" class="p-1.5 rounded-lg text-slate-300 hover:text-white hover:bg-white/10">
+                    <i data-lucide="x" class="w-4 h-4"></i>
+                </button>
+            </div>
+            <form onsubmit="saveScoutsNames(event)" class="p-5 space-y-4">
+                <p class="text-xs text-slate-600">
+                    Personaliza los nombres de los <strong>4 miembros del área de captación</strong> del CF Sant Andreu de la Barca para identificar cada informe.
+                </p>
+                <div class="space-y-3">
+                    <div>
+                        <label class="block text-xs font-bold text-slate-700 mb-1">Scouter 1 (Coordinación / F7)</label>
+                        <input type="text" id="scout-input-0" required class="w-full px-3.5 py-2 rounded-xl border border-slate-300 text-sm focus:outline-none focus:ring-2 focus:ring-sab-yellow">
+                    </div>
+                    <div>
+                        <label class="block text-xs font-bold text-slate-700 mb-1">Scouter 2</label>
+                        <input type="text" id="scout-input-1" required class="w-full px-3.5 py-2 rounded-xl border border-slate-300 text-sm focus:outline-none focus:ring-2 focus:ring-sab-yellow">
+                    </div>
+                    <div>
+                        <label class="block text-xs font-bold text-slate-700 mb-1">Scouter 3</label>
+                        <input type="text" id="scout-input-2" required class="w-full px-3.5 py-2 rounded-xl border border-slate-300 text-sm focus:outline-none focus:ring-2 focus:ring-sab-yellow">
+                    </div>
+                    <div>
+                        <label class="block text-xs font-bold text-slate-700 mb-1">Scouter 4</label>
+                        <input type="text" id="scout-input-3" required class="w-full px-3.5 py-2 rounded-xl border border-slate-300 text-sm focus:outline-none focus:ring-2 focus:ring-sab-yellow">
+                    </div>
+                </div>
+                <div class="flex justify-end gap-2 pt-3 border-t border-slate-100">
+                    <button type="button" onclick="closeScoutsModal()" class="px-4 py-2 rounded-xl border border-slate-300 text-xs font-bold text-slate-700 hover:bg-slate-50">Cancelar</button>
+                    <button type="submit" class="px-4 py-2 rounded-xl bg-sab-yellow hover:bg-sab-yellowDark text-sab-dark text-xs font-extrabold shadow-sm">Guardar Equipo</button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <!-- =====================================================================
+         MODAL DE CONFIRMACIÓN PERSONALIZADO (SIN ALERT/CONFIRM NATIVOS)
+    ====================================================================== -->
+    <div id="confirm-modal" class="fixed inset-0 z-50 hidden bg-slate-900/60 backdrop-blur-xs p-4 flex items-center justify-center">
+        <div class="bg-white rounded-2xl max-w-sm w-full p-5 shadow-2xl border border-slate-200 space-y-4">
+            <div class="flex items-start gap-3">
+                <div class="w-10 h-10 rounded-xl bg-rose-100 text-sab-red flex items-center justify-center shrink-0">
+                    <i data-lucide="alert-triangle" class="w-5 h-5"></i>
+                </div>
+                <div>
+                    <h4 id="confirm-title" class="font-extrabold text-base text-slate-900">¿Confirmar acción?</h4>
+                    <p id="confirm-message" class="text-xs text-slate-600 mt-1 leading-relaxed">Esta acción no se puede deshacer.</p>
+                </div>
+            </div>
+            <div class="flex justify-end gap-2 pt-2">
+                <button onclick="closeConfirmModal()" class="px-3.5 py-2 rounded-xl border border-slate-200 text-xs font-bold text-slate-700 hover:bg-slate-50">Cancelar</button>
+                <button id="confirm-accept-btn" class="px-3.5 py-2 rounded-xl bg-sab-red hover:bg-sab-redDark text-white text-xs font-extrabold">Confirmar</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Notificación Flotante (Toast) -->
+    <div id="toast-container" class="fixed bottom-4 right-4 z-50 flex flex-col gap-2 pointer-events-none"></div>
+
+    <!-- =====================================================================
+         LÓGICA DE LA APLICACIÓN CON SINCRONIZACIÓN COMPARTIDA EN LA NUBE
+    ====================================================================== -->
+    <script type="module">
+        import { initializeApp } from "https://www.gstatic.com/firebasejs/11.6.1/firebase-app.js";
+        import { getAuth, signInAnonymously, signInWithCustomToken } from "https://www.gstatic.com/firebasejs/11.6.1/firebase-auth.js";
+        import { getFirestore, doc, setDoc, deleteDoc, onSnapshot, collection } from "https://www.gstatic.com/firebasejs/11.6.1/firebase-firestore.js";
+
+        // =====================================================================
+        // CONFIGURACIÓN DE NUBE (CONECTADA AL PROYECTO CAPTACION-CFSABA)
+        // =====================================================================
+        const MANUAL_FIREBASE_CONFIG = {
+            apiKey: "AIzaSyB1BxApvQtty042UFZQ3qzpC6MKq-KtA2s",
+            authDomain: "captacion-cfsaba.firebaseapp.com",
+            projectId: "captacion-cfsaba",
+            storageBucket: "captacion-cfsaba.firebasestorage.app",
+            messagingSenderId: "858918619064",
+            appId: "1:858918619064:web:478887ba40bc9bacdb314d",
+            measurementId: "G-521K5BYJE0"
+        };
+
+        const appId = 'cfsaba-captacion-2728';
+        let db = null;
+        let auth = null;
+        let currentUser = null;
+        let cloudEnabled = false;
+
+        try {
+            const activeConfig = MANUAL_FIREBASE_CONFIG || (typeof __firebase_config !== 'undefined' && __firebase_config ? JSON.parse(__firebase_config) : null);
+            if (activeConfig) {
+                const app = initializeApp(activeConfig);
+                db = getFirestore(app);
+                auth = getAuth(app);
+                cloudEnabled = true;
+            }
+        } catch (err) {
+            console.error("Error inicializando nube:", err);
+            cloudEnabled = false;
+        }
+
+        // Claves de respaldo local
+        const STORAGE_PLAYERS_KEY = 'cfsab_scouting_2728_players_v1';
+        const STORAGE_SCOUTS_KEY  = 'cfsab_scouting_2728_scouts_v1';
+        const STORAGE_ACTIVE_KEY  = 'cfsab_scouting_2728_active_scout_v1';
+
+        // Lista fija de categorías F7 para la temporada 2027/2028
+        const F7_CATEGORIES = [
+            'Sub 12 (2016)',
+            'Sub 11 (2017)',
+            'Sub 10 (2018)',
+            'Sub 9 (2019)',
+            'Sub 8 (2020)',
+            'Sub 7 / Promeses (2021-22)'
+        ];
+
+        // Etiquetas subjetivas rápidas para Fútbol 7
+        const AVAILABLE_TRAITS = [
+            'Buen 1vs1',
+            'Visión de juego',
+            'Perfilado antes de recibir',
+            'Salida de balón limpia',
+            'Liderazgo / Habla en campo',
+            'Intensidad tras pérdida',
+            'Golpeo / Finalización',
+            'Velocidad al espacio',
+            'Juego aéreo / Valentía',
+            'Gran margen de mejora'
+        ];
+
+        // Equipo de 4 Scouters por defecto
+        const DEFAULT_SCOUTS = [
+            'Albert Pineda',
+            'Joan Garcia',
+            'Juan Carlos',
+            'Dani Cano'
+        ];
+
+        let scouts = [...DEFAULT_SCOUTS];
+        let activeScout = DEFAULT_SCOUTS[0];
+        let players = [];
+        let selectedFormTraits = [];
+
+        // =====================================================================
+        // UTILIDADES DE INTERFAZ Y NOTIFICACIONES
+        // =====================================================================
+        function showToast(message, type = 'success') {
+            const container = document.getElementById('toast-container');
+            const toast = document.createElement('div');
+            const bgClass = type === 'error' ? 'bg-sab-red text-white' : 'bg-sab-dark text-white border border-slate-700';
+            const iconName = type === 'error' ? 'alert-circle' : 'check-circle-2';
+            toast.className = `${bgClass} px-4 py-3 rounded-xl shadow-xl text-xs font-bold flex items-center gap-2.5 transition-all duration-300`;
+            toast.innerHTML = `<i data-lucide="${iconName}" class="w-4 h-4 text-sab-yellow shrink-0"></i><span>${message}</span>`;
+            container.appendChild(toast);
+            if (window.lucide) lucide.createIcons();
+            setTimeout(() => {
+                toast.style.opacity = '0';
+                toast.style.transform = 'translateY(8px)';
+                setTimeout(() => toast.remove(), 300);
+            }, 3200);
+        }
+
+        // Guardado de respaldo en memoria de sesión + sincronización en nube
+        async function syncPlayerToCloud(playerObj) {
+            if (!cloudEnabled || !db || !currentUser) return;
+            try {
+                const playerRef = doc(db, 'artifacts', appId, 'public', 'data', 'players', playerObj.id);
+                await setDoc(playerRef, playerObj);
+            } catch (err) {
+                console.error("Error guardando jugador en la nube:", err);
+                showToast("Error de conexión al sincronizar ficha", "error");
+            }
+        }
+
+        async function deletePlayerFromCloud(playerId) {
+            if (!cloudEnabled || !db || !currentUser) return;
+            try {
+                const playerRef = doc(db, 'artifacts', appId, 'public', 'data', 'players', playerId);
+                await deleteDoc(playerRef);
+            } catch (err) {
+                console.error("Error eliminando jugador en la nube:", err);
+                showToast("Error al eliminar en la nube", "error");
+            }
+        }
+
+        async function syncScoutsToCloud(scoutsList) {
+            if (!cloudEnabled || !db || !currentUser) return;
+            try {
+                const configRef = doc(db, 'artifacts', appId, 'public', 'data', 'settings', 'scouts_team');
+                await setDoc(configRef, { names: scoutsList });
+            } catch (err) {
+                console.error("Error guardando equipo de scouters:", err);
+            }
+        }
+
+        // Inicialización de Autenticación y Escucha en Tiempo Real
+        async function initSharedDatabase() {
+            if (!cloudEnabled || !auth || !db) {
+                syncScoutsUI();
+                refreshAllViews();
+                return;
+            }
+
+            try {
+                if (typeof __initial_auth_token !== 'undefined' && __initial_auth_token) {
+                    const cred = await signInWithCustomToken(auth, __initial_auth_token);
+                    currentUser = cred.user;
+                } else {
+                    const cred = await signInAnonymously(auth);
+                    currentUser = cred.user;
+                }
+
+                if (!currentUser) return;
+
+                // 1. Escuchar cambios en tiempo real del equipo de 4 scouters
+                const scoutsDocRef = doc(db, 'artifacts', appId, 'public', 'data', 'settings', 'scouts_team');
+                onSnapshot(scoutsDocRef, (snapshot) => {
+                    if (snapshot.exists() && Array.isArray(snapshot.data().names) && snapshot.data().names.length === 4) {
+                        scouts = snapshot.data().names;
+                        if (!scouts.includes(activeScout)) {
+                            activeScout = scouts[0];
+                        }
+                        syncScoutsUI();
+                        refreshAllViews();
+                    } else {
+                        syncScoutsToCloud(scouts);
+                    }
+                }, (error) => {
+                    console.error("Error escuchando equipo de scouters:", error);
+                });
+
+                // 2. Escuchar en tiempo real todos los jugadores añadidos por cualquiera de los 4 scouters
+                const playersColRef = collection(db, 'artifacts', appId, 'public', 'data', 'players');
+                onSnapshot(playersColRef, (snapshot) => {
+                    const cloudPlayers = [];
+                    snapshot.forEach((docSnap) => {
+                        cloudPlayers.push(docSnap.data());
+                    });
+                    // Ordenar en memoria del más reciente al más antiguo
+                    cloudPlayers.sort((a, b) => (b.updatedAt || b.createdTimestamp || 0) - (a.updatedAt || a.createdTimestamp || 0));
+                    players = cloudPlayers;
+                    refreshAllViews();
+                }, (error) => {
+                    console.error("Error escuchando jugadores compartidos:", error);
+                });
+
+            } catch (err) {
+                console.error("Error en autenticación compartida:", err);
+            }
+        }
+
+        // =====================================================================
+        // APERTURA DE LA FCF EN VENTANA FLOTANTE ACOPLADA / PANTALLA DIVIDIDA
+        // =====================================================================
+        function openFCFFloating(url) {
+            const screenW = window.screen.availWidth || 1280;
+            const screenH = window.screen.availHeight || 800;
+            const popupW = Math.max(480, Math.floor(screenW * 0.48));
+            const popupH = Math.max(620, screenH - 40);
+            const leftPos = Math.max(0, screenW - popupW);
+            const topPos = 20;
+
+            const features = `popup=yes,width=${popupW},height=${popupH},left=${leftPos},top=${topPos},resizable=yes,scrollbars=yes`;
+            const fcfWin = window.open(url, 'FCF_Portal_CFSABA', features);
+
+            if (fcfWin) {
+                fcfWin.focus();
+                showToast('Portal FCF abierto en ventana acoplada a la derecha');
+            } else {
+                showToast('Activa las ventanas emergentes o usa el botón "Pestaña"', 'error');
+            }
+        }
+
+        function calculateAvg(p) {
+            const hasStr = p.str !== undefined && p.str !== null && p.str !== '';
+            const count = hasStr ? 5 : 4;
+            const sum = (Number(p.tech) || 0) + (Number(p.tact) || 0) + (Number(p.phys) || 0) + (Number(p.att) || 0) + (hasStr ? (Number(p.str) || 0) : 0);
+            return (sum / count).toFixed(1);
+        }
+
+        function getStatusBadge(status) {
+            const map = {
+                'En seguimiento': 'bg-slate-100 text-slate-700 border-slate-200',
+                'Prioridad alta': 'bg-rose-50 text-sab-red border-rose-200',
+                'Contactado': 'bg-blue-50 text-blue-700 border-blue-200',
+                'Prueba programada': 'bg-amber-50 text-amber-800 border-amber-200',
+                'Fichado 27/28': 'bg-emerald-50 text-emerald-700 border-emerald-200',
+                'Descartado': 'bg-zinc-100 text-zinc-500 border-zinc-200'
+            };
+            const cls = map[status] || map['En seguimiento'];
+            return `<span class="inline-flex items-center px-2.5 py-0.5 rounded-full text-[11px] font-bold border ${cls}">${status}</span>`;
+        }
+
+        function formatTrialDateTime(isoString) {
+            if (!isoString) return '';
+            const d = new Date(isoString);
+            if (isNaN(d.getTime())) return isoString;
+            return d.toLocaleDateString('es-ES', {
+                weekday: 'short',
+                day: '2-digit',
+                month: 'short',
+                hour: '2-digit',
+                minute: '2-digit'
+            });
+        }
+
+        // =====================================================================
+        // GESTIÓN DE LOS 4 SCOUTERS
+        // =====================================================================
+        function syncScoutsUI() {
+            const headerSelect = document.getElementById('active-scout-select');
+            if (headerSelect) {
+                headerSelect.innerHTML = scouts.map(s => `<option value="${s}" class="bg-slate-900 text-white font-semibold" ${s === activeScout ? 'selected' : ''}>${s}</option>`).join('');
+            }
+
+            const filterSelect = document.getElementById('filter-scout');
+            if (filterSelect) {
+                const currentFilter = filterSelect.value;
+                filterSelect.innerHTML = `<option value="ALL">Todos los scouters</option>` +
+                    scouts.map(s => `<option value="${s}" ${s === currentFilter ? 'selected' : ''}>${s}</option>`).join('');
+            }
+        }
+
+        function changeActiveScout(newScout) {
+            activeScout = newScout;
+            renderDashboard();
+            showToast(`Sesión activa como: ${activeScout}`);
+        }
+
+        function openScoutsModal() {
+            scouts.forEach((name, idx) => {
+                const input = document.getElementById(`scout-input-${idx}`);
+                if (input) input.value = name;
+            });
+            document.getElementById('scouts-modal').classList.remove('hidden');
+        }
+
+        function closeScoutsModal() {
+            document.getElementById('scouts-modal').classList.add('hidden');
+        }
+
+        async function saveScoutsNames(e) {
+            e.preventDefault();
+            const oldScouts = [...scouts];
+            const updated = [0, 1, 2, 3].map(i => document.getElementById(`scout-input-${i}`).value.trim() || `Scouter ${i + 1}`);
+
+            for (let i = 0; i < players.length; i++) {
+                const p = players[i];
+                const idx = oldScouts.indexOf(p.scout);
+                const newScoutName = idx !== -1 ? updated[idx] : p.scout;
+                const updatedLogs = (p.logs || []).map(log => {
+                    const lIdx = oldScouts.indexOf(log.author);
+                    return { ...log, author: lIdx !== -1 ? updated[lIdx] : log.author };
+                });
+                const updatedPlayer = { ...p, scout: newScoutName, logs: updatedLogs };
+                players[i] = updatedPlayer;
+                await syncPlayerToCloud(updatedPlayer);
+            }
+
+            const activeIdx = oldScouts.indexOf(activeScout);
+            scouts = updated;
+            activeScout = activeIdx !== -1 ? updated[activeIdx] : updated[0];
+
+            await syncScoutsToCloud(scouts);
+            syncScoutsUI();
+            refreshAllViews();
+            closeScoutsModal();
+            showToast('Nombres de los 4 scouters actualizados para todos');
+        }
+
+        // =====================================================================
+        // NAVEGACIÓN ENTRE PESTAÑAS
+        // =====================================================================
+        function switchTab(tabName) {
+            ['dashboard', 'players', 'trials', 'fcf'].forEach(t => {
+                document.getElementById(`view-${t}`).classList.add('hidden');
+                const btn = document.getElementById(`nav-${t}`);
+                btn.classList.remove('bg-white/15', 'text-white');
+                btn.classList.add('text-slate-300');
+            });
+
+            document.getElementById(`view-${tabName}`).classList.remove('hidden');
+            const activeBtn = document.getElementById(`nav-${tabName}`);
+            activeBtn.classList.add('bg-white/15', 'text-white');
+            activeBtn.classList.remove('text-slate-300');
+
+            refreshAllViews();
+        }
+
+        // =====================================================================
+        // RENDERIZADO DEL PANEL GENERAL (DASHBOARD)
+        // =====================================================================
+        function renderDashboard() {
+            const activePlayers = players.filter(p => p.status !== 'Descartado');
+            const priorityCount = players.filter(p => p.status === 'Prioridad alta').length;
+            const trialsCount = players.filter(p => p.status === 'Prueba programada' || p.trialDate).length;
+            const signedCount = players.filter(p => p.status === 'Fichado 27/28').length;
+
+            document.getElementById('kpi-total').textContent = activePlayers.length;
+            document.getElementById('kpi-priority').textContent = priorityCount;
+            document.getElementById('kpi-trials').textContent = trialsCount;
+            document.getElementById('kpi-signed').textContent = signedCount;
+
+            document.getElementById('badge-total-players').textContent = players.length;
+            document.getElementById('badge-total-trials').textContent = trialsCount;
+
+            // Desglose por categoría F7
+            const catContainer = document.getElementById('category-breakdown');
+            catContainer.innerHTML = F7_CATEGORIES.map(cat => {
+                const count = players.filter(p => p.category === cat && p.status !== 'Descartado').length;
+                const signed = players.filter(p => p.category === cat && p.status === 'Fichado 27/28').length;
+                const pct = Math.min(100, count * 12);
+                return `
+                    <div onclick="filterByCategoryFromDashboard('${cat}')" class="p-3.5 rounded-xl border border-slate-200/80 hover:border-sab-yellow hover:bg-amber-50/30 transition cursor-pointer">
+                        <div class="flex items-center justify-between text-xs font-bold text-slate-800">
+                            <span>${cat}</span>
+                            <span class="px-2 py-0.5 rounded-md bg-slate-100 text-slate-700">${count} jug.</span>
+                        </div>
+                        <div class="w-full h-2 bg-slate-100 rounded-full overflow-hidden mt-2.5">
+                            <div class="h-full bg-sab-dark rounded-full transition-all" style="width: ${pct}%"></div>
+                        </div>
+                        <div class="flex items-center justify-between text-[11px] text-slate-500 mt-1.5">
+                            <span>En radar activo</span>
+                            <span class="font-semibold text-emerald-700">${signed} fichados</span>
+                        </div>
+                    </div>
+                `;
+            }).join('');
+
+            // Resumen de actividad de los 4 scouters
+            const scoutsList = document.getElementById('scouts-summary-list');
+            scoutsList.innerHTML = scouts.map((scoutName, index) => {
+                const count = players.filter(p => p.scout === scoutName).length;
+                const isCurrent = scoutName === activeScout;
+                return `
+                    <div class="flex items-center justify-between p-2.5 rounded-xl ${isCurrent ? 'bg-amber-50/70 border border-amber-200' : 'bg-slate-50 border border-slate-100'}">
+                        <div class="flex items-center gap-2.5">
+                            <div class="w-8 h-8 rounded-xl ${isCurrent ? 'bg-sab-yellow text-sab-dark' : 'bg-sab-dark text-white'} font-extrabold text-xs flex items-center justify-center">
+                                S${index + 1}
+                            </div>
+                            <div>
+                                <p class="text-xs font-bold text-slate-900">${scoutName}</p>
+                                <p class="text-[11px] text-slate-500">${isCurrent ? 'Activo ahora' : 'Captador F7'}</p>
+                            </div>
+                        </div>
+                        <span class="px-2.5 py-1 rounded-lg bg-white border border-slate-200 text-xs font-extrabold text-slate-800">
+                            ${count} ${count === 1 ? 'ficha' : 'fichas'}
+                        </span>
+                    </div>
+                `;
+            }).join('');
+
+            // Jugadores destacados
+            const highlights = players
+                .filter(p => p.status === 'Prioridad alta' || p.status === 'Prueba programada')
+                .slice(0, 6);
+
+            const highContainer = document.getElementById('dashboard-highlights');
+            if (highlights.length === 0) {
+                highContainer.innerHTML = `
+                    <div class="col-span-full text-center py-8 bg-slate-50 rounded-2xl border border-dashed border-slate-300">
+                        <p class="text-sm font-bold text-slate-700">Aún no hay jugadores prioritarios o con prueba programada</p>
+                        <p class="text-xs text-slate-500 mt-1">Crea una nueva ficha de campo para compartirla al instante con los 4 scouters.</p>
+                    </div>
+                `;
+            } else {
+                highContainer.innerHTML = highlights.map(p => createPlayerCardHTML(p)).join('');
+            }
+            if (window.lucide) lucide.createIcons();
+        }
+
+        function filterByCategoryFromDashboard(cat) {
+            switchTab('players');
+            document.getElementById('filter-category').value = cat;
+            renderPlayersGrid();
+        }
+
+        // =====================================================================
+        // RENDERIZADO DE LA CARTERA DE JUGADORES
+        // =====================================================================
+        function resetFilters() {
+            document.getElementById('filter-search').value = '';
+            document.getElementById('filter-category').value = 'ALL';
+            document.getElementById('filter-status').value = 'ALL';
+            document.getElementById('filter-scout').value = 'ALL';
+            renderPlayersGrid();
+        }
+
+        function renderPlayersGrid() {
+            const q = document.getElementById('filter-search').value.toLowerCase().trim();
+            const cat = document.getElementById('filter-category').value;
+            const status = document.getElementById('filter-status').value;
+            const scout = document.getElementById('filter-scout').value;
+
+            const filtered = players.filter(p => {
+                const matchText = !q ||
+                    p.name.toLowerCase().includes(q) ||
+                    (p.club && p.club.toLowerCase().includes(q)) ||
+                    (p.notes && p.notes.toLowerCase().includes(q)) ||
+                    (p.position && p.position.toLowerCase().includes(q));
+                const matchCat = cat === 'ALL' || p.category === cat;
+                const matchStatus = status === 'ALL' || p.status === status;
+                const matchScout = scout === 'ALL' || p.scout === scout;
+                return matchText && matchCat && matchStatus && matchScout;
+            });
+
+            const grid = document.getElementById('players-grid');
+            if (filtered.length === 0) {
+                grid.innerHTML = `
+                    <div class="col-span-full bg-white rounded-2xl p-10 text-center border border-slate-200/80 shadow-sm">
+                        <div class="w-12 h-12 rounded-2xl bg-slate-100 text-slate-500 flex items-center justify-center mx-auto mb-3">
+                            <i data-lucide="search-x" class="w-6 h-6"></i>
+                        </div>
+                        <h3 class="font-extrabold text-base text-slate-900">No hay jugadores que coincidan</h3>
+                        <p class="text-xs text-slate-500 mt-1 max-w-md mx-auto">
+                            Ajusta los filtros de búsqueda o registra un nuevo jugador observado en los campos de Fútbol 7.
+                        </p>
+                        <button onclick="openPlayerModal()" class="mt-4 inline-flex items-center gap-1.5 px-4 py-2 rounded-xl bg-sab-yellow text-sab-dark text-xs font-extrabold">
+                            <i data-lucide="plus" class="w-4 h-4"></i>
+                            Registrar Jugador
+                        </button>
+                    </div>
+                `;
+            } else {
+                grid.innerHTML = filtered.map(p => createPlayerCardHTML(p)).join('');
+            }
+            if (window.lucide) lucide.createIcons();
+        }
+
+        function createPlayerCardHTML(p) {
+            const avg = calculateAvg(p);
+            const traitsHtml = (p.traits || []).slice(0, 3).map(t =>
+                `<span class="px-2 py-0.5 rounded-md bg-slate-100 text-slate-700 text-[11px] font-medium">${t}</span>`
+            ).join('');
+
+            return `
+                <article class="bg-white rounded-2xl p-4 sm:p-5 border border-slate-200/90 shadow-sm hover:shadow-md hover:border-slate-300 transition flex flex-col justify-between">
+                    <div>
+                        <!-- Cabecera tarjeta -->
+                        <div class="flex items-start justify-between gap-2">
+                            <div>
+                                <span class="text-[11px] font-bold text-sab-red uppercase tracking-wide">${p.category}</span>
+                                <h3 onclick="openDetailModal('${p.id}')" class="font-extrabold text-base text-slate-900 hover:text-sab-red cursor-pointer leading-snug mt-0.5">
+                                    ${p.name}
+                                </h3>
+                                <p class="text-xs text-slate-500 mt-0.5 flex items-center gap-1.5">
+                                    <i data-lucide="shield" class="w-3.5 h-3.5 text-slate-400"></i>
+                                    <span>${p.club || 'Sin club / Escuela'}</span>
+                                </p>
+                            </div>
+                            <div class="flex flex-col items-end shrink-0">
+                                <span class="px-2.5 py-1 rounded-xl bg-sab-dark text-sab-yellow font-extrabold text-xs">
+                                    ${avg} / 10
+                                </span>
+                                <span class="text-[10px] text-slate-400 font-semibold mt-1">${p.foot}</span>
+                            </div>
+                        </div>
+
+                        <!-- Estado y Demarcación -->
+                        <div class="flex flex-wrap items-center gap-1.5 mt-3">
+                            ${getStatusBadge(p.status)}
+                            <span class="px-2.5 py-0.5 rounded-full bg-amber-50 text-amber-900 border border-amber-200 text-[11px] font-bold">
+                                ${p.position}
+                            </span>
+                        </div>
+
+                        <!-- Nota subjetiva breve -->
+                        <p class="text-xs text-slate-600 mt-3 line-clamp-2 leading-relaxed">
+                            "${p.notes}"
+                        </p>
+
+                        <!-- Chips de rasgos -->
+                        ${traitsHtml ? `<div class="flex flex-wrap gap-1.5 mt-3">${traitsHtml}</div>` : ''}
+                    </div>
+
+                    <!-- Pie tarjeta: Scouter autor + Acciones -->
+                    <div class="mt-4 pt-3 border-t border-slate-100 flex items-center justify-between gap-2">
+                        <div class="flex items-center gap-1.5 text-[11px] text-slate-500">
+                            <i data-lucide="user-check" class="w-3.5 h-3.5 text-slate-400"></i>
+                            <span class="font-semibold text-slate-700 truncate max-w-[125px]">${p.scout}</span>
+                        </div>
+                        <div class="flex items-center gap-1">
+                            <button onclick="openDetailModal('${p.id}')" title="Ver informe y notas de los 4 scouters" class="px-2.5 py-1.5 rounded-lg bg-slate-100 hover:bg-slate-200 text-slate-800 text-xs font-bold transition">
+                                Informe
+                            </button>
+                            <button onclick="openPlayerModal('${p.id}')" title="Editar ficha" class="p-1.5 rounded-lg text-slate-500 hover:text-sab-dark hover:bg-slate-100 transition">
+                                <i data-lucide="pencil" class="w-3.5 h-3.5"></i>
+                            </button>
+                            <button onclick="askDeletePlayer('${p.id}')" title="Eliminar ficha" class="p-1.5 rounded-lg text-slate-400 hover:text-sab-red hover:bg-rose-50 transition">
+                                <i data-lucide="trash-2" class="w-3.5 h-3.5"></i>
+                            </button>
+                        </div>
+                    </div>
+                </article>
+            `;
+        }
+
+        // =====================================================================
+        // RENDERIZADO DE LA AGENDA DE PRUEBAS EN CAN SALVI
+        // =====================================================================
+        function renderTrialsView() {
+            const trials = players
+                .filter(p => p.status === 'Prueba programada' || p.trialDate)
+                .sort((a, b) => (a.trialDate || '9999').localeCompare(b.trialDate || '9999'));
+
+            const container = document.getElementById('trials-list');
+            if (trials.length === 0) {
+                container.innerHTML = `
+                    <div class="col-span-full bg-white rounded-2xl p-10 text-center border border-slate-200/80 shadow-sm">
+                        <div class="w-12 h-12 rounded-2xl bg-amber-50 text-amber-600 flex items-center justify-center mx-auto mb-3">
+                            <i data-lucide="calendar" class="w-6 h-6"></i>
+                        </div>
+                        <h3 class="font-extrabold text-base text-slate-900">No hay entrenamientos de prueba agendados</h3>
+                        <p class="text-xs text-slate-500 mt-1 max-w-md mx-auto">
+                            Cuando cites a una familia para entrenar en Can Salvi, añade la fecha y teléfono en la ficha del jugador para tener aquí su acceso directo a WhatsApp.
+                        </p>
+                    </div>
+                `;
+            } else {
+                container.innerHTML = trials.map(p => {
+                    const cleanPhone = (p.parentPhone || '').replace(/\D/g, '');
+                    const waText = encodeURIComponent(
+                        `Hola ${p.parentName || ''}, te escribimos desde el Área de Captación de Fútbol Base del CF Sant Andreu de la Barca. Nos gustaría invitar a ${p.name} a realizar una sesión de entrenamiento con nuestro equipo (${p.category}) en el Municipal de Can Salvi${p.trialDate ? ' el ' + formatTrialDateTime(p.trialDate) : ''}. ¿Os iría bien venir? ¡Un saludo!`
+                    );
+                    const waUrl = cleanPhone ? `https://wa.me/34${cleanPhone}?text=${waText}` : null;
+
+                    return `
+                        <div class="bg-white rounded-2xl p-5 border border-slate-200/90 shadow-sm flex flex-col justify-between gap-4">
+                            <div class="flex items-start justify-between gap-3">
+                                <div>
+                                    <div class="flex items-center gap-2">
+                                        ${getStatusBadge(p.status)}
+                                        <span class="text-xs font-bold text-slate-500">${p.category}</span>
+                                    </div>
+                                    <h3 class="font-extrabold text-lg text-slate-900 mt-1.5">${p.name}</h3>
+                                    <p class="text-xs text-slate-500">Procedencia: <strong class="text-slate-700">${p.club || 'No indicada'}</strong> · ${p.position}</p>
+                                </div>
+                                <div class="text-right shrink-0">
+                                    <span class="inline-flex items-center gap-1 px-3 py-1.5 rounded-xl bg-amber-50 text-amber-900 border border-amber-200 text-xs font-extrabold">
+                                        <i data-lucide="clock" class="w-3.5 h-3.5 text-amber-600"></i>
+                                        ${p.trialDate ? formatTrialDateTime(p.trialDate) : 'Fecha por definir'}
+                                    </span>
+                                </div>
+                            </div>
+
+                            <div class="bg-slate-50 rounded-xl p-3 border border-slate-100 text-xs text-slate-700 flex flex-wrap items-center justify-between gap-2">
+                                <div>
+                                    <span class="text-slate-400 block text-[10px] uppercase font-bold">Contacto Familiar</span>
+                                    <strong>${p.parentName || 'Sin nombre'}</strong> · ${p.parentPhone || 'Sin teléfono'}
+                                </div>
+                                <div class="text-right">
+                                    <span class="text-slate-400 block text-[10px] uppercase font-bold">Scouter Responsable</span>
+                                    <strong>${p.scout}</strong>
+                                </div>
+                            </div>
+
+                            <div class="flex flex-wrap items-center justify-between gap-2 pt-2 border-t border-slate-100">
+                                ${waUrl ? `
+                                    <a href="${waUrl}" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-bold shadow-xs transition">
+                                        <i data-lucide="message-circle" class="w-4 h-4"></i>
+                                        Citar por WhatsApp
+                                    </a>
+                                ` : `
+                                    <button onclick="openPlayerModal('${p.id}')" class="inline-flex items-center gap-1.5 px-3 py-2 rounded-xl bg-slate-100 text-slate-600 text-xs font-bold hover:bg-slate-200">
+                                        <i data-lucide="phone-plus" class="w-3.5 h-3.5"></i>
+                                        Añadir teléfono familiar
+                                    </button>
+                                `}
+
+                                <div class="flex items-center gap-1.5">
+                                    <button onclick="markPlayerSigned('${p.id}')" class="px-3 py-2 rounded-xl bg-sab-yellow hover:bg-sab-yellowDark text-sab-dark text-xs font-extrabold transition">
+                                        Confirmar Fichaje 27/28
+                                    </button>
+                                    <button onclick="openPlayerModal('${p.id}')" class="p-2 rounded-xl border border-slate-200 text-slate-600 hover:bg-slate-50">
+                                        <i data-lucide="pencil" class="w-3.5 h-3.5"></i>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    `;
+                }).join('');
+            }
+            if (window.lucide) lucide.createIcons();
+        }
+
+        async function markPlayerSigned(id) {
+            const idx = players.findIndex(p => p.id === id);
+            if (idx === -1) return;
+            players[idx].status = 'Fichado 27/28';
+            players[idx].updatedAt = Date.now();
+            players[idx].logs = players[idx].logs || [];
+            players[idx].logs.unshift({
+                author: activeScout,
+                date: new Date().toLocaleDateString('es-ES', { day: '2-digit', month: 'short', hour: '2-digit', minute: '2-digit' }),
+                text: '¡Jugador confirmado para la plantilla 2027/2028 del CF Sant Andreu de la Barca!'
+            });
+            await syncPlayerToCloud(players[idx]);
+            refreshAllViews();
+            showToast(`${players[idx].name} marcado como Fichado 27/28`);
+        }
+
+        // =====================================================================
+        // MODAL DE CREACIÓN / EDICIÓN DE FICHA
+        // =====================================================================
+        function renderTraitChips() {
+            const container = document.getElementById('trait-chips-container');
+            container.innerHTML = AVAILABLE_TRAITS.map(trait => {
+                const isSelected = selectedFormTraits.includes(trait);
+                return `
+                    <button type="button" onclick="toggleFormTrait('${trait}')" class="px-2.5 py-1 rounded-lg text-xs font-semibold border transition cursor-pointer ${
+                        isSelected
+                            ? 'bg-sab-dark text-sab-yellow border-sab-dark shadow-xs'
+                            : 'bg-white text-slate-600 border-slate-200 hover:border-slate-300'
+                    }">
+                        ${isSelected ? '✓ ' : '+ '}${trait}
+                    </button>
+                `;
+            }).join('');
+        }
+
+        function toggleFormTrait(trait) {
+            if (selectedFormTraits.includes(trait)) {
+                selectedFormTraits = selectedFormTraits.filter(t => t !== trait);
+            } else {
+                selectedFormTraits.push(trait);
+            }
+            renderTraitChips();
+        }
+
+        function autoSelectCategoryByYear() {
+            const yr = document.getElementById('field-birthYear').value;
+            const map = {
+                '2016': 'Sub 12 (2016)',
+                '2017': 'Sub 11 (2017)',
+                '2018': 'Sub 10 (2018)',
+                '2019': 'Sub 9 (2019)',
+                '2020': 'Sub 8 (2020)',
+                '2021': 'Sub 7 / Promeses (2021-22)',
+                '2022': 'Sub 7 / Promeses (2021-22)'
+            };
+            if (map[yr]) document.getElementById('field-category').value = map[yr];
+        }
+
+        function updateRangeLabels() {
+            const tech = Number(document.getElementById('field-tech').value);
+            const tact = Number(document.getElementById('field-tact').value);
+            const phys = Number(document.getElementById('field-phys').value);
+            const att  = Number(document.getElementById('field-att').value);
+            const str  = Number(document.getElementById('field-str').value);
+
+            document.getElementById('val-tech').textContent = tech;
+            document.getElementById('val-tact').textContent = tact;
+            document.getElementById('val-phys').textContent = phys;
+            document.getElementById('val-att').textContent = att;
+            document.getElementById('val-str').textContent = str;
+
+            const avg = ((tech + tact + phys + att + str) / 5).toFixed(1);
+            document.getElementById('modal-avg-score').textContent = `Media: ${avg}`;
+        }
+
+        function openPlayerModal(playerId = null, forceTrialStatus = false) {
+            const form = document.getElementById('player-form');
+            form.reset();
+            document.getElementById('modal-scout-badge').textContent = activeScout;
+
+            if (playerId) {
+                const p = players.find(item => item.id === playerId);
+                if (!p) return;
+                document.getElementById('modal-player-title').textContent = 'Editar Ficha de Captación';
+                document.getElementById('player-id').value = p.id;
+                document.getElementById('field-name').value = p.name;
+                document.getElementById('field-birthYear').value = p.birthYear || '2018';
+                document.getElementById('field-category').value = p.category;
+                document.getElementById('field-club').value = p.club || '';
+                document.getElementById('field-position').value = p.position || 'Mediocentro / Organizador';
+                document.getElementById('field-foot').value = p.foot || 'Diestro';
+                document.getElementById('field-status').value = p.status || 'En seguimiento';
+                document.getElementById('field-tech').value = p.tech || 7;
+                document.getElementById('field-tact').value = p.tact || 7;
+                document.getElementById('field-phys').value = p.phys || 7;
+                document.getElementById('field-att').value = p.att || 8;
+                document.getElementById('field-str').value = p.str !== undefined ? p.str : 7;
+                document.getElementById('field-notes').value = p.notes || '';
+                document.getElementById('field-parentName').value = p.parentName || '';
+                document.getElementById('field-parentPhone').value = p.parentPhone || '';
+                document.getElementById('field-trialDate').value = p.trialDate || '';
+                selectedFormTraits = [...(p.traits || [])];
+            } else {
+                document.getElementById('modal-player-title').textContent = 'Nueva Ficha de Captación';
+                document.getElementById('player-id').value = '';
+                document.getElementById('field-status').value = forceTrialStatus ? 'Prueba programada' : 'En seguimiento';
+                selectedFormTraits = [];
+            }
+
+            updateRangeLabels();
+            renderTraitChips();
+            document.getElementById('player-modal').classList.remove('hidden');
+            if (window.lucide) lucide.createIcons();
+        }
+
+        function closePlayerModal() {
+            document.getElementById('player-modal').classList.add('hidden');
+        }
+
+        async function savePlayerForm(e) {
+            e.preventDefault();
+            const id = document.getElementById('player-id').value;
+            const nowStr = new Date().toLocaleDateString('es-ES', { day: '2-digit', month: 'short', hour: '2-digit', minute: '2-digit' });
+            const nowTs = Date.now();
+
+            const payload = {
+                name: document.getElementById('field-name').value.trim(),
+                birthYear: document.getElementById('field-birthYear').value,
+                category: document.getElementById('field-category').value,
+                club: document.getElementById('field-club').value.trim(),
+                position: document.getElementById('field-position').value,
+                foot: document.getElementById('field-foot').value,
+                status: document.getElementById('field-status').value,
+                tech: Number(document.getElementById('field-tech').value),
+                tact: Number(document.getElementById('field-tact').value),
+                phys: Number(document.getElementById('field-phys').value),
+                att: Number(document.getElementById('field-att').value),
+                str: Number(document.getElementById('field-str').value),
+                traits: [...selectedFormTraits],
+                notes: document.getElementById('field-notes').value.trim(),
+                parentName: document.getElementById('field-parentName').value.trim(),
+                parentPhone: document.getElementById('field-parentPhone').value.trim(),
+                trialDate: document.getElementById('field-trialDate').value,
+                updatedAt: nowTs
+            };
+
+            if (id) {
+                const idx = players.findIndex(p => p.id === id);
+                if (idx !== -1) {
+                    const existing = players[idx];
+                    const logs = existing.logs || [];
+                    logs.unshift({
+                        author: activeScout,
+                        date: nowStr,
+                        text: `Ficha actualizada (Estado: ${payload.status}).`
+                    });
+                    const updatedPlayer = { ...existing, ...payload, logs };
+                    players[idx] = updatedPlayer;
+                    await syncPlayerToCloud(updatedPlayer);
+                    showToast(`Ficha de ${payload.name} actualizada y compartida`);
+                }
+            } else {
+                const newPlayer = {
+                    id: 'jug_' + nowTs + '_' + Math.floor(Math.random() * 1000),
+                    scout: activeScout,
+                    createdAt: nowStr,
+                    createdTimestamp: nowTs,
+                    ...payload,
+                    logs: [
+                        {
+                            author: activeScout,
+                            date: nowStr,
+                            text: `Primer informe registrado: ${payload.notes}`
+                        }
+                    ]
+                };
+                players.unshift(newPlayer);
+                await syncPlayerToCloud(newPlayer);
+                showToast(`${payload.name} guardado y visible para los 4 scouters`);
+            }
+
+            closePlayerModal();
+            refreshAllViews();
+        }
+
+        // =====================================================================
+        // MODAL DE INFORME COMPLETO Y BITÁCORA COMPARTIDA (4 SCOUTERS)
+        // =====================================================================
+        function openDetailModal(playerId) {
+            const p = players.find(item => item.id === playerId);
+            if (!p) return;
+            const avg = calculateAvg(p);
+
+            const logsHtml = (p.logs || []).map(log => `
+                <div class="p-3 rounded-xl bg-slate-50 border border-slate-200/70">
+                    <div class="flex items-center justify-between text-[11px] mb-1">
+                        <span class="font-extrabold text-sab-dark">${log.author}</span>
+                        <span class="text-slate-400">${log.date}</span>
+                    </div>
+                    <p class="text-xs text-slate-700 leading-relaxed">${log.text}</p>
+                </div>
+            `).join('');
+
+            const content = document.getElementById('detail-modal-content');
+            content.innerHTML = `
+                <div class="bg-sab-dark text-white px-6 py-4 flex items-center justify-between">
+                    <div>
+                        <span class="text-[11px] font-bold uppercase tracking-wider text-sab-yellow">${p.category} · ${p.position}</span>
+                        <h3 class="font-extrabold text-lg sm:text-xl leading-tight mt-0.5">${p.name}</h3>
+                    </div>
+                    <button onclick="closeDetailModal()" class="p-2 rounded-xl text-slate-300 hover:text-white hover:bg-white/10">
+                        <i data-lucide="x" class="w-5 h-5"></i>
+                    </button>
+                </div>
+
+                <div class="p-6 space-y-5 max-h-[82vh] overflow-y-auto">
+                    <!-- Resumen superior -->
+                    <div class="flex flex-wrap items-center justify-between gap-3 pb-4 border-b border-slate-100">
+                        <div class="space-y-1">
+                            <p class="text-xs text-slate-500">Club actual: <strong class="text-slate-900">${p.club || 'No indicado'}</strong> · Pierna: <strong class="text-slate-900">${p.foot}</strong></p>
+                            <p class="text-xs text-slate-500">Captador principal: <strong class="text-slate-900">${p.scout}</strong></p>
+                        </div>
+                        <div class="flex items-center gap-2">
+                            ${getStatusBadge(p.status)}
+                            <span class="px-3 py-1 rounded-xl bg-sab-dark text-sab-yellow font-extrabold text-sm">${avg} / 10</span>
+                        </div>
+                    </div>
+
+                    <!-- Barras de valoración subjetiva -->
+                    <div class="grid grid-cols-2 sm:grid-cols-5 gap-3">
+                        <div class="p-3 rounded-xl bg-slate-50 border border-slate-200/70 text-center">
+                            <span class="text-[11px] font-bold text-slate-500 block">Técnica F7</span>
+                            <span class="text-lg font-extrabold text-slate-900">${p.tech}/10</span>
+                        </div>
+                        <div class="p-3 rounded-xl bg-slate-50 border border-slate-200/70 text-center">
+                            <span class="text-[11px] font-bold text-slate-500 block">Táctica / Decisión</span>
+                            <span class="text-lg font-extrabold text-slate-900">${p.tact}/10</span>
+                        </div>
+                        <div class="p-3 rounded-xl bg-slate-50 border border-slate-200/70 text-center">
+                            <span class="text-[11px] font-bold text-slate-500 block">Condición / Agilidad</span>
+                            <span class="text-lg font-extrabold text-slate-900">${p.phys}/10</span>
+                        </div>
+                        <div class="p-3 rounded-xl bg-slate-50 border border-slate-200/70 text-center">
+                            <span class="text-[11px] font-bold text-slate-500 block">Fuerza Física</span>
+                            <span class="text-lg font-extrabold text-slate-900">${p.str !== undefined ? p.str : 7}/10</span>
+                        </div>
+                        <div class="p-3 rounded-xl bg-slate-50 border border-slate-200/70 text-center col-span-2 sm:col-span-1">
+                            <span class="text-[11px] font-bold text-slate-500 block">Actitud</span>
+                            <span class="text-lg font-extrabold text-slate-900">${p.att}/10</span>
+                        </div>
+                    </div>
+
+                    <!-- Informe de campo -->
+                    <div>
+                        <h4 class="text-xs font-extrabold uppercase tracking-wider text-slate-400 mb-1.5">Valoración Subjetiva Principal</h4>
+                        <p class="text-sm text-slate-700 bg-amber-50/50 border border-amber-200/70 rounded-xl p-3.5 leading-relaxed">
+                            ${p.notes}
+                        </p>
+                        <div class="flex flex-wrap gap-1.5 mt-2.5">
+                            ${(p.traits || []).map(t => `<span class="px-2.5 py-1 rounded-lg bg-slate-100 text-slate-700 text-xs font-semibold">${t}</span>`).join('')}
+                        </div>
+                    </div>
+
+                    <!-- Segunda opinión / Bitácora de los 4 scouters -->
+                    <div class="pt-3 border-t border-slate-200 space-y-3">
+                        <h4 class="text-xs font-extrabold uppercase tracking-wider text-slate-500 flex items-center gap-1.5">
+                            <i data-lucide="messages-square" class="w-4 h-4 text-sab-red"></i>
+                            Bitácora de Seguimiento Compartida (4 Scouters)
+                        </h4>
+
+                        <form onsubmit="addSecondOpinion(event, '${p.id}')" class="flex gap-2">
+                            <input type="text" id="new-log-text" required placeholder="Añadir nota como ${activeScout} (ej. Visto hoy contra Martorell...)" class="flex-1 px-3.5 py-2 rounded-xl border border-slate-300 text-xs focus:outline-none focus:ring-2 focus:ring-sab-yellow">
+                            <button type="submit" class="px-4 py-2 rounded-xl bg-sab-dark hover:bg-slate-800 text-white text-xs font-bold shrink-0">
+                                Añadir Nota
+                            </button>
+                        </form>
+
+                        <div class="space-y-2 max-h-48 overflow-y-auto">
+                            ${logsHtml}
+                        </div>
+                    </div>
+
+                    <!-- Pie del modal -->
+                    <div class="flex items-center justify-between pt-4 border-t border-slate-100">
+                        <button onclick="closeDetailModal(); openPlayerModal('${p.id}')" class="inline-flex items-center gap-1.5 px-4 py-2 rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-800 text-xs font-bold">
+                            <i data-lucide="pencil" class="w-3.5 h-3.5"></i>
+                            Editar Ficha Completa
+                        </button>
+                        <button onclick="closeDetailModal()" class="px-4 py-2 rounded-xl bg-sab-yellow text-sab-dark text-xs font-extrabold">
+                            Cerrar
+                        </button>
+                    </div>
+                </div>
+            `;
+
+            document.getElementById('detail-modal').classList.remove('hidden');
+            if (window.lucide) lucide.createIcons();
+        }
+
+        function closeDetailModal() {
+            document.getElementById('detail-modal').classList.add('hidden');
+        }
+
+        async function addSecondOpinion(e, playerId) {
+            e.preventDefault();
+            const input = document.getElementById('new-log-text');
+            const text = input.value.trim();
+            if (!text) return;
+
+            const idx = players.findIndex(p => p.id === playerId);
+            if (idx === -1) return;
+
+            players[idx].logs = players[idx].logs || [];
+            players[idx].logs.unshift({
+                author: activeScout,
+                date: new Date().toLocaleDateString('es-ES', { day: '2-digit', month: 'short', hour: '2-digit', minute: '2-digit' }),
+                text
+            });
+            players[idx].updatedAt = Date.now();
+
+            await syncPlayerToCloud(players[idx]);
+            openDetailModal(playerId);
+            showToast('Observación compartida con los 4 scouters');
+        }
+
+        // =====================================================================
+        // BORRADO INDIVIDUAL SEGURO
+        // =====================================================================
+        let pendingConfirmCallback = null;
+
+        function openConfirmModal(title, message, onConfirm) {
+            document.getElementById('confirm-title').textContent = title;
+            document.getElementById('confirm-message').textContent = message;
+            pendingConfirmCallback = onConfirm;
+            document.getElementById('confirm-modal').classList.remove('hidden');
+            if (window.lucide) lucide.createIcons();
+        }
+
+        function closeConfirmModal() {
+            document.getElementById('confirm-modal').classList.add('hidden');
+            pendingConfirmCallback = null;
+        }
+
+        document.getElementById('confirm-accept-btn').addEventListener('click', () => {
+            if (pendingConfirmCallback) pendingConfirmCallback();
+            closeConfirmModal();
+        });
+
+        function askDeletePlayer(id) {
+            const p = players.find(item => item.id === id);
+            if (!p) return;
+            openConfirmModal(
+                'Eliminar ficha de jugador',
+                `¿Seguro que quieres borrar la ficha de ${p.name} para todos los scouters?`,
+                async () => {
+                    players = players.filter(item => item.id !== id);
+                    await deletePlayerFromCloud(id);
+                    refreshAllViews();
+                    showToast('Ficha eliminada correctamente');
+                }
+            );
+        }
+
+        // =====================================================================
+        // REFRESCO GENERAL DE TODA LA INTERFAZ
+        // =====================================================================
+        function refreshAllViews() {
+            renderDashboard();
+            renderPlayersGrid();
+            renderTrialsView();
+        }
+
+        // Exponer funciones al ámbito global para los atributos onclick / onchange del HTML
+        window.openFCFFloating = openFCFFloating;
+        window.changeActiveScout = changeActiveScout;
+        window.openScoutsModal = openScoutsModal;
+        window.closeScoutsModal = closeScoutsModal;
+        window.saveScoutsNames = saveScoutsNames;
+        window.switchTab = switchTab;
+        window.filterByCategoryFromDashboard = filterByCategoryFromDashboard;
+        window.resetFilters = resetFilters;
+        window.renderPlayersGrid = renderPlayersGrid;
+        window.openPlayerModal = openPlayerModal;
+        window.closePlayerModal = closePlayerModal;
+        window.savePlayerForm = savePlayerForm;
+        window.toggleFormTrait = toggleFormTrait;
+        window.autoSelectCategoryByYear = autoSelectCategoryByYear;
+        window.updateRangeLabels = updateRangeLabels;
+        window.openDetailModal = openDetailModal;
+        window.closeDetailModal = closeDetailModal;
+        window.addSecondOpinion = addSecondOpinion;
+        window.askDeletePlayer = askDeletePlayer;
+        window.closeConfirmModal = closeConfirmModal;
+        window.markPlayerSigned = markPlayerSigned;
+
+        // Inicialización al cargar la página
+        window.addEventListener('DOMContentLoaded', () => {
+            syncScoutsUI();
+            refreshAllViews();
+            initSharedDatabase();
+        });
+    </script>
+</body>
+</html>
